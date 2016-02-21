@@ -19,7 +19,7 @@
 `node2: DOWN`
 
 
-* Verify that no other process is using Cassandra's port on your system as shown below. In my case, I chose to use 9092 so I'd have no port conflict.
+* As shown below, verify that no other process is using Cassandra's port on your system. In my case, I chose to use 9092 so I'd have no port conflict.
 
 `Viswanaths-MacBook-Pro:ccm viswanathj$ sudo lsof -iTCP -sTCP:LISTEN -n -P`
 
