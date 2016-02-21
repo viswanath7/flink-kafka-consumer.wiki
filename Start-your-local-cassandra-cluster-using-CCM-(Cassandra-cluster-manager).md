@@ -1,14 +1,14 @@
 * Go to the installation directory of your CCM and verify the status of your cluster
 
-`Viswanaths-MacBook-Pro:~ viswanathj$ cd /Users/viswanathj/tools/cassandra-tools/ccm
-Viswanaths-MacBook-Pro:ccm viswanathj$ ccm list
- *demo
-Viswanaths-MacBook-Pro:ccm viswanathj$ ccm status
-Cluster: 'demo'
----------------
-node1: DOWN
-node3: DOWN
-node2: DOWN`
+`Viswanaths-MacBook-Pro:~ viswanathj$ cd /Users/viswanathj/tools/cassandra-tools/ccm`
+`Viswanaths-MacBook-Pro:ccm viswanathj$ ccm list`
+ `*demo`
+`Viswanaths-MacBook-Pro:ccm viswanathj$ ccm status`
+`Cluster: 'demo'`
+`---------------`
+`node1: DOWN`
+`node3: DOWN`
+`node2: DOWN`
 
 * Verify that no other process is using Cassandra's port on your system as shown below. In my case, I chose to use 9092 so I'd have no port conflict.
 
