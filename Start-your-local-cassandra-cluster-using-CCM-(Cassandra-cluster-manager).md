@@ -47,5 +47,41 @@
 Contents of loop_alias.sh shall be as shown below as I'm running nodes on hosts 127.0.0.1, 127.0.0.2 and 127.0.0.3
 
 `#!/bin/bash`
+
 `sudo ifconfig lo0 alias 127.0.0.2 up`
+
 `sudo ifconfig lo0 alias 127.0.0.3 up`
+
+Run it as follows 
+
+`bash ~/scripts/loop_alias.sh`
+
+* Start your cluster by issuing the following command
+
+`ccm start `
+
+* Verify the status of your cluster 
+
+`ccm status`
+
+`Cluster: 'demo'`
+
+`---------------`
+
+`node1: UP`
+
+`node3: UP`
+
+`node2: UP`
+
+* Connect to node2 via CQL shell as shown below 
+
+`ccm node2 cqlsh`
+
+`Connected to demo at 127.0.0.2:9042.`
+
+`[cqlsh 5.0.1 | Cassandra 2.1.1-SNAPSHOT | CQL spec 3.2.0 | Native protocol v3]`
+
+`Use HELP for help.`
+
+`cqlsh>`
