@@ -2,9 +2,13 @@
 
 `Viswanaths-MacBook-Pro:~ viswanathj$ cd /Users/viswanathj/tools/cassandra-tools/ccm`
 
+* List existing clusters. Current one being indicated with a *
+
 `Viswanaths-MacBook-Pro:ccm viswanathj$ ccm list`
 
  `*demo`
+
+* Display status of your current cluster
 
 `Viswanaths-MacBook-Pro:ccm viswanathj$ ccm status`
 
@@ -18,8 +22,7 @@
 
 `node2: DOWN`
 
-
-* As shown below, verify that no other process is using Cassandra's port on your system. In my case, I chose to use 9092 so I'd have no port conflict.
+* As shown below, verify that no other process is using Cassandra's port on your system. List all the processes running on your Mac with corresponding port numbers being used. Unfortunately, C* only shows up as java in tasklist. You probably have JDK installed so _**jps**_ command to find the _**CassandraDaemon**_. In my case, I chose to use 9092 so I'd have no port conflict.
 
 `Viswanaths-MacBook-Pro:ccm viswanathj$ sudo lsof -iTCP -sTCP:LISTEN -n -P`
 
@@ -40,4 +43,9 @@
 `java    462 viswanathj   70u  IPv6 0x8463a73fc236d86d      0t0  TCP *:49273 (LISTEN)`
 
 
+* Create a loop back interface to resolve port conflicts under ~/scripts/loop_alias.sh
+Contents of loop_alias.sh shall be as shown below as I'm running nodes on hosts 127.0.0.1, 127.0.0.2 and 127.0.0.3
 
+`#!/bin/bash`
+`sudo ifconfig lo0 alias 127.0.0.2 up`
+`sudo ifconfig lo0 alias 127.0.0.3 up`
