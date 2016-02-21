@@ -85,3 +85,4 @@ Run it as follows
 `Use HELP for help.`
 
 `cqlsh>`
+
