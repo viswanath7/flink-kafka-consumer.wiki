@@ -4,4 +4,4 @@ Demonstrates how one can integrate kafka, flink and cassandra with spring data. 
 
 To have a basic understanding of kafka, kindly refer to my slides in [slideshare](http://www.slideshare.net/viswanath7/apache-kafka-57130330). That should provide you the necessary background information.
 
-Simialrly, to have an understanding of Cassandra, refer to my slides in [slideshare](http://www.slideshare.net/viswanath7/getting-started-with-cassandra-21).
+Similarly, to have an understanding of Cassandra, refer to my slides in [slideshare](http://www.slideshare.net/viswanath7/getting-started-with-cassandra-21).
